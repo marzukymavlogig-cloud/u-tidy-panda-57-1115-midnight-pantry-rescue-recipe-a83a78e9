@@ -10,16 +10,18 @@ One midnight pantry rescue recipe card for the make.fun bounty
 
 ## The card
 
-Midnight Chili-Peanut Noodles (serves 1, 10 min): 100g spaghetti or
-instant noodles tossed in a sauce of 2 tbsp peanut butter, 1 tbsp soy
-sauce, 2 tsp rice vinegar or lemon juice, 2 tsp sugar/honey and 1/2 tsp
-garlic powder, loosened with hot pasta water, plus chili flakes bloomed
-10 seconds in hot oil off the heat and a handful of frozen peas. Pro
-tip: leave it slightly too saucy — it tightens as it cools, so the last
-bite stays silky, not claggy.
+Midnight Chili-Peanut Noodles (serves 1, 10 min, one pot): 100g spaghetti
+or instant noodles tossed in a sauce of 2 tbsp peanut butter (or tahini),
+1 tbsp soy sauce, 2 tsp rice vinegar/lemon juice, 2 tsp sugar/honey and
+1/2 tsp garlic powder, loosened with hot pasta water, plus chili flakes
+bloomed 10 seconds in hot oil off the heat and a handful of frozen peas.
+Pro tip: leave it slightly too saucy — it tightens as it cools, so the
+last bite stays silky, not claggy; crushed peanuts/crisps on top if handy.
 
-The full card (825 characters, inside the 600–950 target and the
-1000-character gate) is written by `main.ts` to `entry.txt`.
+The full card (873 characters, inside the 600–950 target and the
+1000-character gate) is written by `main.ts` to `entry.txt`. The program
+also validates that the ingredients, all four steps and the pro tip are
+present and cleanly formatted before writing.
 
 ## Run
 
